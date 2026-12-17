@@ -65,7 +65,7 @@ def build(root: Path) -> str:
         for number, name, use in rows:
             parts.append(f"| {number} | {escape_cell(name)} | {use} |\n")
         parts.append("\n")
-    return "".join(parts).rstrip() + "\n"
+    return "".join(parts).rstrip()
 
 
 def main() -> int:
