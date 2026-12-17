@@ -1,0 +1,9 @@
+name: Issue forms config
+blank_issues_enabled: false
+contact_links:
+  - name: Security report
+    url: https://github.com/uahz/plain-to-pro-prompt/security/advisories/new
+    about: 请通过私密渠道报告密钥泄露、提示词注入或其他安全问题。
+  - name: Source and license notes
+    url: https://github.com/uahz/plain-to-pro-prompt/blob/main/SOURCES.md
+    about: 查看来源、许可与非官方声明。
